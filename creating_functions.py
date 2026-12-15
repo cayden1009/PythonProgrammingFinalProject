@@ -1,6 +1,7 @@
 #Add student
 import sqlite3
 connection = sqlite3.connect("students.db")
+connection.execute("PRAGMA foreign_keys = ON")
 cursor = connection.cursor()
 
 def add_student():
@@ -27,6 +28,7 @@ def add_student():
 import sqlite3
 
 connection = sqlite3.connect("students.db")
+connection.execute("PRAGMA foreign_keys = ON")
 cursor = connection.cursor()
 
 def update_student():
@@ -56,6 +58,7 @@ def update_student():
 import sqlite3
 
 connection = sqlite3.connect("students.db")
+connection.execute("PRAGMA foreign_keys = ON")
 cursor = connection.cursor()
 
 def delete_student():
@@ -76,6 +79,7 @@ def delete_student():
 #Reading information
 import sqlite3
 connection = sqlite3.connect("student.db")
+connection.execute("PRAGMA foreign_keys = ON")
 cursor = connection.cursor()
 
 def read_student():
